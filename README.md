@@ -11,6 +11,8 @@
 * 9-?-26 Ship packages by boat! https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/description/
 * 10-19-26 Maze Escape! LeetCode 1926 https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/
 * 11-24-26 https://leetcode.com/problems/longest-continuous-increasing-subsequence/ and note, try this one next for the next level of increasing subsequences! https://leetcode.com/problems/longest-increasing-subsequence/description/
+* 12-2-26 Find if a path exists in a graph: https://leetcode.com/problems/find-if-path-exists-in-graph/description/ 
+
 ### A
 * 8-4-26 Asteroids Leetcode 735 (Stack), Premium   https://leetcode.com/problems/asteroid-collision/description/
 * 8-5-26 https://leetcode.com/problems/group-anagrams/ and try to do as number, not as string: https://leetcode.com/problems/palindrome-number/description/
@@ -19,6 +21,7 @@
 * 9-?-26 LeetCode 658. Find K Closest Elements: https://leetcode.com/problems/find-k-closest-elements/description/
 * 10-19-26 LeetCode 55. Jump Game: https://leetcode.com/problems/jump-game/description/
 * 11-24-26 MaxHeaping it! https://leetcode.com/problems/number-of-recent-calls/description/
+* 12-2-26 Merge two sorted lists https://leetcode.com/problems/merge-two-sorted-lists/
 
 ## Pool of Unasked Questions
 ### N
